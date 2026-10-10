@@ -63,6 +63,14 @@ https://live.france24.com/hls/live/2037220/F24_ES_HI_HLS/master_5000.m3u8
 https://regiocast.streamabc.net/regc-80s80smweb2517500-mp3-192-1672667
 #EXTINF:-1 group-title="Radio" tvg-logo="https://www.radio.de/300/sunshine-live.png?version=bb37d9068a4290755f67529338c0a76f",48 - SUNSHINE
 https://sunsl.streamabc.net/sunsl-sslsimulcast-mp3-192-4434053
+#EXTINF:-1 group-title="TV" tvg-logo="",49 - GUSTOTV
+https://gusto-xumo.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="TV" tvg-logo="",50 - AWEPLUS
+https://aweencore-vizio.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="TV" tvg-logo="https://static.wikia.nocookie.net/fake-channels/images/e/e1/Pop_2015.png",51 - POPUK
+https://narrative-popkids-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="TV" tvg-logo="https://static.wikia.nocookie.net/fake-channels/images/5/57/At_Home_with_Family_Handyman.png",52 - HANDYMAN
+https://linear-458.frequency.stream/dist/xumo/458/hls/master/playlist.m3u8
 #EXTINF:-1 group-title="TV" tvg-logo="https://static.wikia.nocookie.net/fake-channels/images/0/02/Euronews_2023_white.png",54 - EURONEWSEN
 https://dash4.antik.sk/live/test_euronews/playlist.m3u8
 #EXTINF:-1 group-title="TV" tvg-logo="",56 - TTLMUSIC
@@ -113,3 +121,5 @@ https://s5-webradio.chillout.de/chillout/stream/mp3
 https://media-ssl.musicradio.com/Heart90s
 #EXTINF:-1 group-title="Radio" tvg-logo="https://static.wikia.nocookie.net/fake-channels/images/a/a7/BBC_Radio_4_2022.png",104 - BBCRADIO4
 https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/audio_syndication_low_sbr_v1/cfs/bbc_radio_fourfm.m3u8
+#EXTINF:-1 group-title="Radio" tvg-logo="https://static.wikia.nocookie.net/fake-channels/images/e/e7/BBC_Radio_1_2021.png",105 - BBCRADIO1
+https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/audio_syndication_low_sbr_v1/cfs/bbc_radio_one.m3u8
