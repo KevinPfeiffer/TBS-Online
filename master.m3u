@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://whiplash.cc/scheds/schedule.xml"
+#EXTM3U x-tvg-url="https://whiplash.cc/scheds/schedule.xml, https://vantagetv.eu/epg.xml"
 #EXTINF:-1 group-title="Radio" tvg-logo="https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/47798b7d-e52b-4f9a-851c-f88287336389/TBS-Info-2023-Zeno-FM.png",0 - TBS INFO
 http://stream.zeno.fm/qig2iqwqnsmuv
 #EXTINF:-1 group-title="TV" tvg-logo="https://static.wikia.nocookie.net/fake-channels/images/6/69/TBS_Now_2025.png",1 - TBS NOW
@@ -6,17 +6,17 @@ https://183.bozztv.com/giatv/giatv-live_513020923_67Xwbnqa2HcEw27/live_513020923
 #EXTINF:-1 group-title="Radio" tvg-logo="https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/6b730091-ed25-4d1c-9374-3826be0b7555/TBS-Radio-2023-boxed.png",2 - TBS FM
 http://stream.laut.fm/tbs2003
 #EXTINF:-1 group-title="TV" tvg-logo="https://static.wikia.nocookie.net/fake-channels/images/2/24/U%26TBS_2024.png",3 - U&TBS
-https://live20.bozztv.com/giatvplayout7/giatv-210239/playlist.m3u8
+https://183.giatvcdn.com/giatvplayout7/giatv-210239/playlist.m3u8
 #EXTINF:-1 group-title="TV" tvg-name="Whiplash" tvg-id="C1.1.146.ersatztv.org" tvg-logo="https://whiplash.cc/assets/img/channels/whiplash.png",8 - WHIPLASH
 https://toy.vcdn.fyi/whiplash/index.m3u8
 #EXTINF:-1 group-title="TV" tvg-logo="https://static.wikia.nocookie.net/fake-channels/images/8/8c/Deluxe_Music_2019.png",9 - DLX MUSIC
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
 #EXTINF:-1 group-title="TV" tvg-logo="https://static.wikia.nocookie.net/fake-channels/images/6/6b/Tagesschau24_2012.png",14 - TGS 24
 https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8
-#EXTINF:-1 group-title="TV" tvg-logo="https://static.wikia.nocookie.net/fake-channels/images/3/30/France_24_2013.png",17 - FRANCE24FR
-https://live.france24.com/hls/live/2037179/F24_FR_HI_HLS/master_5000.m3u8
-#EXTINF:-1 group-title="TV" tvg-logo="https://static.wikia.nocookie.net/fake-channels/images/3/30/France_24_2013.png",18 - FRANCE24EN
-https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_5000.m3u8
+#EXTINF:-1 group-title="TV" tvg-logo="https://static.wikia.nocookie.net/fake-channels/images/9/9f/Franceinfo_2016.png",17 - FRANCEINFO
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/france_info/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="TV" tvg-logo="https://static.wikia.nocookie.net/fake-channels/images/0/02/BBC_News_2023.png",18 - BBCNEWS
+https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/mobile_wifi_main_hd_abr_v2.m3u8
 #EXTINF:-1 group-title="TV" tvg-logo="https://static.wikia.nocookie.net/fake-channels/images/f/f8/Deutsche_Welle_2012_white.png",19 - DW-EN
 https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
 #EXTINF:-1 group-title="TV" tvg-logo="https://static.wikia.nocookie.net/fake-channels/images/8/87/Failarmy_2015.png",20 - FAILARMY
@@ -29,10 +29,10 @@ https://jukin-peopleareawesome-2-no.samsung.wurl.tv/playlist.m3u8
 https://toy.vcdn.fyi/dijit/index.m3u8
 #EXTINF:-1 group-title="TV" tvg-logo="https://static.wikia.nocookie.net/fake-channels/images/f/f8/Deutsche_Welle_2012_white.png",24 - DW-AR
 https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/index.m3u8
-#EXTINF:-1 group-title="TV" tvg-logo="",26 - VNTG DANCE
-https://cdn-fi1.lulzy.eu/vdance_1080/index.m3u8
-#EXTINF:-1 group-title="TV" tvg-logo="",27 - VNTG CLSC
-https://cdn-fi1.lulzy.eu/vclassic_1080/index.m3u8
+#EXTINF:-1 group-title="TV" tvg-id="vdance" tvg-logo="",26 - VNTG DANCE
+https://cdn-fi2.lulzy.eu/vdance_1080/index.m3u8
+#EXTINF:-1 group-title="TV" tvg-id="vclassic" tvg-logo="",27 - VNTG CLSC
+https://cdn-fi2.lulzy.eu/vclassic_1080/index.m3u8
 #EXTINF:-1 group-title="TV" tvg-logo="https://static.wikia.nocookie.net/fake-channels/images/6/69/Weather_Spy.png",29 - WEATHERSPY
 https://jukin-weatherspy-2-mx.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="TV" tvg-logo="https://api.ardmediathek.de/image-service/images/urn%3Aard%3Aimage%3Ab28c3ee884d87574?ch=b630bf24fb394da2",31 - SWR3 VR
@@ -41,10 +41,10 @@ https://swrswr3vr-hls.akamaized.net/hls/live/2018683/swr3vr/master.m3u8
 https://toy.vcdn.fyi/fizz/index.m3u8
 #EXTINF:-1 group-title="TV" tvg-logo="https://cdn.bongo.stream/channel-assets/eel_ch/icon.png",35 - EELTV
 https://toy.vcdn.fyi/eel_ch/index.m3u8
-#EXTINF:-1 group-title="TV" tvg-logo="",37 - VNTG MUSIC
-https://cdn-fi1.lulzy.eu/vmusic_1080/index.m3u8
-#EXTINF:-1 group-title="TV" tvg-logo="",38 - VNTG ROCK
-https://cdn-fi1.lulzy.eu/vrock_1080/index.m3u8
+#EXTINF:-1 group-title="TV" tvg-id="vmusic" tvg-logo="",37 - VNTG MUSIC
+https://cdn-fi2.lulzy.eu/vmusic_1080/index.m3u8
+#EXTINF:-1 group-title="TV" tvg-id="vrock" tvg-logo="",38 - VNTG ROCK
+https://cdn-fi2.lulzy.eu/vrock_1080/index.m3u8
 #EXTINF:-1 group-title="TV" tvg-name="atlas" tvg-id="C7.151.ersatztv.org" tvg-logo="https://whiplash.cc/assets/img/channels/atlas.png",39 - ATLAS
 https://toy.vcdn.fyi/whiplash-atlas/index.m3u8
 #EXTINF:-1 group-title="TV" tvg-name="Window TV" tvg-id="C3.147.ersatztv.org" tvg-logo="https://whiplash.cc/assets/img/channels/windowtv.png",40 - WINDOWTV
@@ -55,10 +55,10 @@ https://toy.vcdn.fyi/whiplash-biwi/index.m3u8
 https://toy.vcdn.fyi/whiplash-2/index.m3u8
 #EXTINF:-1 group-title="TV" tvg-name="Whiplash Cinema" tvg-id="C3.1.148.ersatztv.org" tvg-logo="https://whiplash.cc/assets/img/channels/whiplashcinema.png",43 - WLCINEMA
 https://toy.vcdn.fyi/whiplash-cinema/index.m3u8
-#EXTINF:-1 group-title="TV" tvg-logo="https://static.wikia.nocookie.net/fake-channels/images/3/30/France_24_2013.png",44 - FRANCE24AR
-https://live.france24.com/hls/live/2037222/F24_AR_HI_HLS/master_5000.m3u8
-#EXTINF:-1 group-title="TV" tvg-logo="https://static.wikia.nocookie.net/fake-channels/images/3/30/France_24_2013.png",45 - FRANCE24ES
-https://live.france24.com/hls/live/2037220/F24_ES_HI_HLS/master_5000.m3u8
+#EXTINF:-1 group-title="TV" tvg-logo="https://static.wikia.nocookie.net/fake-channels/images/f/fb/Al_Jazeera_2001.png",44 - AJ AR
+https://live-hls-apps-aja-fa.getaj.net/AJA/index.m3u8
+#EXTINF:-1 group-title="TV" tvg-logo="https://static.wikia.nocookie.net/tbslogos/images/b/b4/24_Horas_2026.png",45 - TVE 24H
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/24h/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="Radio" tvg-logo="https://www.radio.de/300/80s80s.jpeg?version=effecbae12b20628245a7475ef199e91",47 - 80S80S
 https://regiocast.streamabc.net/regc-80s80smweb2517500-mp3-192-1672667
 #EXTINF:-1 group-title="Radio" tvg-logo="https://www.radio.de/300/sunshine-live.png?version=bb37d9068a4290755f67529338c0a76f",48 - SUNSHINE
@@ -107,6 +107,8 @@ https://streamcdnf27-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0t
 https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
 #EXTINF:-1 group-title="TV" tvg-logo="https://static.wikia.nocookie.net/fake-channels/images/f/f8/Deutsche_Welle_2012_white.png",78 - DW-RU
 https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/master.m3u8
+#EXTINF:-1 group-title="TV" tvg-logo="https://static.wikia.nocookie.net/fake-channels/images/f/fb/Al_Jazeera_2001.png",79 - AJ EN
+https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
 #EXTINF:-1 group-title="Radio" tvg-logo="https://static.wikia.nocookie.net/fake-channels/images/5/5e/Rock_Antenne_2017.png",100 - ROCK-ANT
 https://s4-webradio.rockantenne.de/rockantenne/stream/mp3
 #EXTINF:-1 group-title="Radio" tvg-logo="https://static.wikia.nocookie.net/fake-channels/images/c/c3/Oldie_Antenne_2021.png",101 - OLDIE-ANT
@@ -119,3 +121,5 @@ https://media-ssl.musicradio.com/Heart90s
 https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/audio_syndication_low_sbr_v1/cfs/bbc_radio_fourfm.m3u8
 #EXTINF:-1 group-title="Radio" tvg-logo="https://static.wikia.nocookie.net/fake-channels/images/e/e7/BBC_Radio_1_2021.png",105 - BBCRADIO1
 https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/audio_syndication_low_sbr_v1/cfs/bbc_radio_one.m3u8
+#EXTINF:-1 group-title="Radio" tvg-logo="https://static.wikia.nocookie.net/fake-channels/images/a/a8/BBC_Radio_2_2022.png",106 - BBCRADIO2
+https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/audio_syndication_low_sbr_v1/cfs/bbc_radio_two.m3u8
