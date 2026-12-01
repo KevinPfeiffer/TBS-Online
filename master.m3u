@@ -137,7 +137,7 @@ https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/s
 https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/audio_syndication_low_sbr_v1/cfs/bbc_radio_one.m3u8
 #EXTINF:-1 group-title="Radio" tvg-logo="https://static.wikia.nocookie.net/fake-channels/images/a/a8/BBC_Radio_2_2022.png",106 - BBCRADIO2
 https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/audio_syndication_low_sbr_v1/cfs/bbc_radio_two.m3u8
-#EXTINF:-1 group-title="Radio" tvg-logo="https://herald.musicradio.com/media/a409ae26-861a-4564-866d-7bb87e3ad917.png",107 - HEART90S
+#EXTINF:-1 group-title="Radio" tvg-logo="https://herald.musicradio.com/media/a409ae26-861a-4564-866d-7bb87e3ad917.png",107 - HEART80S
 https://media-ssl.musicradio.com/Heart80s
 #EXTINF:-1 group-title="Radio" tvg-logo="https://www.radio.de/100/90s90shits.png?version=ab6727dedf80b320d9c927144ab0408f69d02dd1",108 - 90S90S
 https://regiocast.streamabc.net/regc-90s90spop4760822-mp3-192-9403761
