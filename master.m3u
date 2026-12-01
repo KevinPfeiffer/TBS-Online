@@ -33,8 +33,12 @@ https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/index.m3u8
 https://cdn-fi2.lulzy.eu/vdance_1080/index.m3u8
 #EXTINF:-1 group-title="TV" tvg-id="vclassic" tvg-logo="",27 - VNTG CLSC
 https://cdn-fi2.lulzy.eu/vclassic_1080/index.m3u8
+#EXTINF:-1 group-title="TV" tvg-id="vbase" tvg-logo="",28 - VNTG BASE
+https://cdn-fi2.lulzy.eu/vbase_1080/index.m3u8
 #EXTINF:-1 group-title="TV" tvg-logo="https://static.wikia.nocookie.net/fake-channels/images/6/69/Weather_Spy.png",29 - WEATHERSPY
 https://jukin-weatherspy-2-mx.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 group-title="TV" tvg-id="vxmas" tvg-logo="",30 - VNTG XMAS
+https://cdn-fi1.lulzy.eu/vxmas_stream/index.m3u8
 #EXTINF:-1 group-title="TV" tvg-logo="https://api.ardmediathek.de/image-service/images/urn%3Aard%3Aimage%3Ab28c3ee884d87574?ch=b630bf24fb394da2",31 - SWR3 VR
 https://swrswr3vr-hls.akamaized.net/hls/live/2018683/swr3vr/master.m3u8
 #EXTINF:-1 group-title="TV" tvg-logo="https://cdn.bongo.stream/channel-assets/fizz/icon.png",34 - FIZZTV
@@ -109,6 +113,16 @@ https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
 https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/master.m3u8
 #EXTINF:-1 group-title="TV" tvg-logo="https://static.wikia.nocookie.net/fake-channels/images/f/fb/Al_Jazeera_2001.png",79 - AJ EN
 https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
+#EXTINF:-1 group-title="TV" tvg-logo="",80 - AJ NOW AR
+https://live-hls-web-aja2-gcp.thehlive.com/AJA2/index.m3u8
+#EXTINF:-1 group-title="TV" tvg-logo="",81 - ENT CHNL
+https://cdn.40mediagroup.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 group-title="TV" tvg-logo="",82 - FR24 FAST
+https://amg00106-amg00106c1-rakuten-uk-4654.playouts.now.amagi.tv/playlist/amg00106-france24fast-france24-rakutenuk/playlist.m3u8
+#EXTINF:-1 group-title="TV" tvg-logo="https://static.wikia.nocookie.net/fake-channels/images/3/30/France_24_2013.png",83 - FRANCE24EN
+https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8
+#EXTINF:-1 group-title="TV" tvg-logo="https://static.wikia.nocookie.net/fake-channels/images/3/30/France_24_2013.png",84 - FRANCE24FR
+https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8
 #EXTINF:-1 group-title="Radio" tvg-logo="https://static.wikia.nocookie.net/fake-channels/images/5/5e/Rock_Antenne_2017.png",100 - ROCK-ANT
 https://s4-webradio.rockantenne.de/rockantenne/stream/mp3
 #EXTINF:-1 group-title="Radio" tvg-logo="https://static.wikia.nocookie.net/fake-channels/images/c/c3/Oldie_Antenne_2021.png",101 - OLDIE-ANT
@@ -123,3 +137,7 @@ https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/s
 https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/audio_syndication_low_sbr_v1/cfs/bbc_radio_one.m3u8
 #EXTINF:-1 group-title="Radio" tvg-logo="https://static.wikia.nocookie.net/fake-channels/images/a/a8/BBC_Radio_2_2022.png",106 - BBCRADIO2
 https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/audio_syndication_low_sbr_v1/cfs/bbc_radio_two.m3u8
+#EXTINF:-1 group-title="Radio" tvg-logo="https://herald.musicradio.com/media/a409ae26-861a-4564-866d-7bb87e3ad917.png",107 - HEART90S
+https://media-ssl.musicradio.com/Heart80s
+#EXTINF:-1 group-title="Radio" tvg-logo="https://www.radio.de/100/90s90shits.png?version=ab6727dedf80b320d9c927144ab0408f69d02dd1",108 - 90S90S
+https://regiocast.streamabc.net/regc-90s90spop4760822-mp3-192-9403761
